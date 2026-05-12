@@ -58,7 +58,7 @@ dependencies = [
     "rtree",
     "scikit-learn",
     "exifread",
-    "urllib3>=2",
+    "urllib3>=2.7.0",
     "aiostream>=0.7.0",
 ]
 readme = "README.md"
